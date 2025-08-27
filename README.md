@@ -9,21 +9,31 @@ These projects are focused on practicing core frontend skills while building too
 
 ### 🔢 Calculator
 A basic calculator that supports addition, subtraction, multiplication, and division.
+Live demo : https://rimsha-shoukat.github.io/utilities/calculator/
 
 ### 🎂 Age Calculator
 Enter your date of birth and calculate your exact age in years, months, and days.
+Live demo : https://rimsha-shoukat.github.io/utilities/age-calculator/
+
+### 📝 Counter app
+A lightweight counter app where users can increment, clear, save, and reset counter value.
+Live demo : https://rimsha-shoukat.github.io/utilities/counter-app/
 
 ### 📝 Notes App
 A lightweight notes app where users can add, edit, and delete personal notes.
-
-### ⏱ Stopwatch
-A digital stopwatch with start, pause, reset, and lap recording features.
-
-### ✅ To-Do List
-A simple task manager that allows users to add, mark complete, and delete daily tasks.
+Live demo : https://rimsha-shoukat.github.io/utilities/notes-app/
 
 ### 🔐 Password Generator
 Generates strong and random passwords including alphabets, numbers, and special characters.
+Live demo : https://rimsha-shoukat.github.io/utilities/password-generator/
+
+### ⏱ Stopwatch
+A digital stopwatch with start, pause, reset, and lap recording features.
+Live demo : https://rimsha-shoukat.github.io/utilities/stop-watch/
+
+### ✅ To-Do List
+A simple task manager that allows users to add, mark complete, and delete daily tasks.
+Live demo : https://rimsha-shoukat.github.io/utilities/to-do-list/
 
 ---
 
