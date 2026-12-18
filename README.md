@@ -42,6 +42,11 @@ A simple task manager that allows users to add, mark complete, and delete daily 
 
 Live demo : https://rimsha-shoukat.github.io/utilities/to-do-list/
 
+### ✅ Typing Speed Test
+A lightweight web app that measures your typing speed (WPM) and accuracy in real time with instant character-by-character feedback.
+
+Live demo : https://rimsha-shoukat.github.io/utilities/typing-speed-test/
+
 ---
 
 ## 🎯 Purpose
