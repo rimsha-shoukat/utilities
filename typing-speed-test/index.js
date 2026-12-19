@@ -16,7 +16,44 @@ const sentences = [
   "when you feel stuck step back and trace the data flow"
 ];
 
+let currentSentence;
+let timer;
+
 function startGame() {
+  document.querySelector(".input").innerHTML = "";
   let random = Math.floor(Math.random() * sentences.length);
-  document.querySelector(".input").textContent = sentences[random];
+  for (let i = 0; i < sentences[random].length; i++) {
+    document.querySelector(".input").innerHTML += `<span>${sentences[random][i]}</span>`
+  }
+  currentSentence = sentences[random];
 };
+
+startGame();
+let mistakes = 0;
+
+function matchInput() {
+  let text = document.querySelector(".user-input").value;
+  let spans = document.querySelectorAll(".input>span");
+  spans.forEach(span => span.style.color = "white");
+  for (let i = 0; i < text.length; i++) {
+    console.log(text, text[i], currentSentence[i]);
+    if (currentSentence[i] !== text[i]) {
+      spans[i].style.color = "red";
+      mistakes++;
+    } else {
+      spans[i].style.color = "green";
+    }
+  }
+  if (text === currentSentence) {
+    document.querySelector(".user-input").removeEventListener("input", matchInput);
+    let newTimer = Date.now() - timer;
+    let min = newTimer / 1000 / 60;
+    document.querySelector(".wpm").textContent = Math.round((text.length / 5) / min);
+    document.querySelector(".accuracy").textContent = Math.round(((text.length - mistakes) / text.length) * 100);
+  }
+}
+
+function startTyping() {
+  timer = Date.now();
+  document.querySelector(".user-input").addEventListener("input", matchInput);
+}

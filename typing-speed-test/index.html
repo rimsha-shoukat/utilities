@@ -11,11 +11,11 @@
   <main>
     <p>Type this sentence:</p>
     <h3 class="input"></h3>
-    <input class="user-input" type="text" />
+    <input onfocus="startTyping()" class="user-input" type="text" />
     <section>
       <div>
-        <h5>WPM:<span>00%</span></h5>
-        <h5>Accuracy:<span>00%</span></h5>
+        <h5>WPM:<span class="wpm">00%</span></h5>
+        <h5>Accuracy:<span class="accuracy">00%</span></h5>
       </div>
       <button onclick="startGame()">Restart</button>
     </section>
