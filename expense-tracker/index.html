@@ -23,6 +23,9 @@
         <option>Food</option>
         <option>Travel</option>
         <option>Bills</option>
+        <option>Education</option>
+        <option>Cloths</option>
+        <option>Extras</option>
       </select>
 
       <label for="date">Date</label>
@@ -36,56 +39,40 @@
         <label for="expenses">Expenses:</label>
         <select id="expenses">
           <option value="all">All</option>
-          <option>Jan</option>
-          <option>Feb</option>
-          <option>Mar</option>
-          <option>May</option>
-          <option>June</option>
-          <option>July</option>
-          <option>Aug</option>
-          <option>Sep</option>
-          <option>Oct</option>
-          <option>Nov</option>
-          <option>Dec</option>
+          <option value="1">Jan</option>
+          <option value="2">Feb</option>
+          <option value="3">Mar</option>
+          <option value="4">April</option>
+          <option value="5">May</option>
+          <option value="6">June</option>
+          <option value="7">July</option>
+          <option value="8">Aug</option>
+          <option value="9">Sep</option>
+          <option value="10">Oct</option>
+          <option value="11">Nov</option>
+          <option value="12">Dec</option>
         </select>
         <label for="filter">filter:</label>
         <select id="filter">
           <option value="all">All</option>
-          <option>Food</option>
-          <option>Travel</option>
-          <option>Bills</option>
+          <option value="Food">Food</option>
+          <option value="Travel">Travel</option>
+          <option value="Bills">Bills</option>
+          <option value="Education">Education</option>
+          <option value="Cloths">Cloths</option>
+          <option value="Extras">Extras</option>
         </select>
       </header>
 
       <ul id="expense-list" class="scroll expense-list">
-        <li><span>Lunch</span><span>Food</span><span>250</span></li>
-        <li><span>Bus pass</span><span>Travel</span><span>1200</span></li>
-        <li><span>Wifi</span><span>Bills</span><span>2500</span></li>
       </ul>
 
-      <h2>By category (sorted)</h2>
+      <h2 style="margin-top: 40px;">By category (sorted)</h2>
       <ul id="category-list" class="scroll category-list">
-        <li>
-          <span class="name">Bills</span>
-          <div class="track">
-            <div class="bar" style="--p: 62"></div><span>62%</span>
-          </div>
-        </li>
-        <li>
-          <span class="name">Travel</span>
-          <div class="track">
-            <div class="bar" style="--p: 30"></div><span>30%</span>
-          </div>
-        </li>
-        <li>
-          <span class="name">Food</span>
-          <div class="track">
-            <div class="bar" style="--p: 8"></div><span>8%</span>
-          </div>
-        </li>
       </ul>
     </section>
   </main>
+  <script src="script.js"></script>
 </body>
 
 </html>
